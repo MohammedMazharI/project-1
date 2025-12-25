@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiet & Aspirasys | Timesheets</title>
+    <link rel="stylesheet" href="../assests/css/auth.css">
+    <link rel="stylesheet" href="/assests/css/main.css">
+</head>
+<body>
+    <header class="portal-header">
+        <div class="header-content">
+            <div class="logo-area">
+                <h1>Tiet & Aspirasys</h1>
+                <p>Student Management System</p>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="my-courses.html">My Courses</a></li>
+                    <li><a href="my-projects.html">Projects</a></li>
+                    <li><a href="my-timesheets.html">Timesheets</a></li>
+                    <li><a href="my-interview.html">Interviews</a></li>
+                    <li><a href="achievements.html">Achievements</a></li>
+                    <li><a href="daily-goals.html">Daily Goals</a></li>
+                    <li><a href="announcements.html">Announcements</a></li>
+                    <li><a href="my-profile.html">Profile</a></li>
+                    <li><a href="#">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <div class="page-container">
+        <div class="page-header">
+            <h1>Time Management</h1>
+            <p>Track your study hours and academic activities</p>
+        </div>
+        
+        <div class="dashboard-layout">
+            <div class="content-card">
+                <div class="card-title-area">
+                    <h2>Weekly Hours</h2>
+                    <span class="card-tag tag-blue">Current</span>
+                </div>
+                <div style="margin: 20px 0;">
+                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;">
+                        <div style="text-align: center; background: #f8f9fa; padding: 15px; border-radius: 8px;">
+                            <div style="font-size: 12px; color: #666;">Mon</div>
+                            <div style="font-size: 22px; font-weight: bold;">6.5</div>
+                        </div>
+                        <div style="text-align: center; background: #f8f9fa; padding: 15px; border-radius: 8px;">
+                            <div style="font-size: 12px; color: #666;">Tue</div>
+                            <div style="font-size: 22px; font-weight: bold;">7.0</div>
+                        </div>
+                        <div style="text-align: center; background: #f8f9fa; padding: 15px; border-radius: 8px;">
+                            <div style="font-size: 12px; color: #666;">Wed</div>
+                            <div style="font-size: 22px; font-weight: bold;">5.5</div>
+                        </div>
+                        <div style="text-align: center; background: #f8f9fa; padding: 15px; border-radius: 8px;">
+                            <div style="font-size: 12px; color: #666;">Thu</div>
+                            <div style="font-size: 22px; font-weight: bold;">6.0</div>
+                        </div>
+                    </div>
+                    <div style="margin-top: 20px; padding: 15px; background: #e8f4fc; border-radius: 8px;">
+                        <div style="display: flex; justify-content: space-between; font-weight: bold;">
+                            <span>Weekly Total:</span>
+                            <span>25.0 hours</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="content-card">
+                <div class="card-title-area">
+                    <h2>Monthly Summary</h2>
+                    <span class="card-tag tag-gray">Overview</span>
+                </div>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Week</th>
+                            <th>Hours</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Week 1 (Jun 1-7)</td>
+                            <td>28.5</td>
+                            <td>Approved</td>
+                        </tr>
+                        <tr>
+                            <td>Week 2 (Jun 8-14)</td>
+                            <td>32.0</td>
+                            <td>Approved</td>
+                        </tr>
+                        <tr>
+                            <td>Week 3 (Jun 15-21)</td>
+                            <td>25.5</td>
+                            <td>Pending</td>
+                        </tr>
+                        <tr>
+                            <td>Week 4 (Jun 22-28)</td>
+                            <td>18.0</td>
+                            <td>In Progress</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div style="margin-top: 15px; padding: 12px; background: #f0f9f0; border-radius: 6px;">
+                    <div style="display: flex; justify-content: space-between; font-weight: bold;">
+                        <span>Monthly Total:</span>
+                        <span>104.0 hours</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="content-card">
+                <div class="card-title-area">
+                    <h2>Log Hours</h2>
+                    <span class="card-tag tag-green">Submit</span>
+                </div>
+                <div class="form-field">
+                    <label>Date</label>
+                    <input type="date">
+                </div>
+                <div class="form-field">
+                    <label>Activity Type</label>
+                    <select>
+                        <option>Course Study</option>
+                        <option>Project Work</option>
+                        <option>Lab Session</option>
+                        <option>Research</option>
+                        <option>Group Study</option>
+                    </select>
+                </div>
+                <div class="form-field">
+                    <label>Hours</label>
+                    <input type="number" min="0.5" max="12" step="0.5" placeholder="Enter hours">
+                </div>
+                <button class="btn btn-success" style="width: 100%;">Submit Entry</button>
+            </div>
+            
+            <div class="content-card">
+                <div class="card-title-area">
+                    <h2>Activity Analysis</h2>
+                    <span class="card-tag tag-orange">Insights</span>
+                </div>
+                <div style="margin-top: 15px;">
+                    <div style="margin-bottom: 15px;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                            <span>Course Study</span>
+                            <span>42%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 42%; background: #3498db;"></div>
+                        </div>
+                    </div>
+                    <div style="margin-bottom: 15px;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                            <span>Project Work</span>
+                            <span>35%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 35%; background: #2ecc71;"></div>
+                        </div>
+                    </div>
+                    <div style="margin-bottom: 15px;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                            <span>Research</span>
+                            <span>18%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 18%; background: #f39c12;"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                            <span>Other</span>
+                            <span>5%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 5%; background: #9b59b6;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="../assets/js/navigation.js"></script>
+    <script src="../assets/js/auth.js"></script>
+</body>
+</html>
